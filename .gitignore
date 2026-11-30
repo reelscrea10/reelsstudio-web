@@ -1,0 +1,5 @@
+node_modules/
+.env
+build/
+public/reelsstudio-web.zip
+public/reelsstudio-backend.zip
