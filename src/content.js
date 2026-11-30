@@ -11,8 +11,8 @@ export const SITE = {
   descripcion:
     "Estudio creativo de marketing digital y producción audiovisual para emprendedores, pymes y marcas que están creciendo.",
   email: "reels.crea10@gmail.com",
-  telefono: "+503 7355 9118",
-  whatsapp: "50373559118", // ← solo dígitos con código de país
+  telefono: "+503 7004 4725",
+  whatsapp: "50370044725", // ← solo dígitos con código de país
   whatsappMensaje:
     "Hola Reels Studio, quiero cotizar un proyecto para mi marca.",
   ubicacion: "San Salvador, El Salvador",
