@@ -24,7 +24,9 @@ const Contact = () => {
     if (sending) return;
     setSending(true);
     try {
-      await axios.post(`${API}/contact`, form);
+      await axios.post("https://formspree.io/f/https://formspree.io/f/mljbyapr", form, {
+  headers: { Accept: "application/json" }
+});
       toast.success("¡Mensaje enviado! Te contactaremos muy pronto.");
       setForm(initialForm);
     } catch (err) {
